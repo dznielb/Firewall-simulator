@@ -20,7 +20,7 @@ The program keeps a list of allowed ports (it starts with **80** and **443**). F
 Requires Python 3.
 
 ```
-python firewall.py
+firewallsimulator.py
 ```
 
 Type 1, 2, 3 or 4 to choose an option, then enter a port number when asked.
